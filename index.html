@@ -71,6 +71,13 @@
       border-radius: 8px;
       box-shadow: 0 2px 4px rgba(0,0,0,0.05);
     }
+    @media (max-width: 600px) {
+      body { padding: 24px 14px; }
+      h1 { font-size: 1.8em; }
+      .section { padding: 18px; }
+      p { text-align: left; }
+      ul, ol { margin-left: 22px; }
+    }
     code {
       background: #f0f0f0;
       padding: 2px 6px;
@@ -81,241 +88,132 @@
 </head>
 <body>
 
-<h1>🔐 Soul Codex Privacy Policy</h1>
-<p class="updated"><strong>Last Updated:</strong> September 7, 2026</p>
+<h1>Soul Codex Privacy Policy</h1>
+<p class="updated"><strong>Last Updated:</strong> December 5, 2026</p>
 
 <div class="section">
 <h2>Overview</h2>
-<p>Soul Codex ("App," "we," "us," or "our") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our iOS mobile application.</p>
-<p>Please read this Privacy Policy carefully. If you do not agree with our policies and practices, please do not use our App.</p>
+<p>This policy explains what information Soul Codex ("we," "us," "our") collects, how it is used and shared, how long it is kept, and how you can access or delete it. Soul Codex separates data kept on your device from information used by server-backed features, and gives you controls for both.</p>
+<p>If you do not agree with this policy, please do not use the app.</p>
 </div>
 
 <div class="section">
 <h2>1. Information We Collect</h2>
 
-<h3>1.1 Information You Provide Directly</h3>
-<p>When you use Soul Codex, we collect the following information that you voluntarily provide:</p>
-<p><strong>Birth Information:</strong></p>
+<h3>1.1 Information you provide</h3>
 <ul>
-<li>Full name</li>
-<li>Date of birth</li>
-<li>Time of birth (exact or approximate)</li>
-<li>Birth location (city, state, country, or coordinates)</li>
-<li>Timezone</li>
+<li>Birth details used to generate a profile (for example name, date, time and place of birth)</li>
+<li>Optional behavioral or assessment responses</li>
+<li>Account information for authenticated experiences</li>
+<li>Contact details you explicitly choose with the device contact picker. Soul Codex does not upload your address book.</li>
+<li>For optional Soul Circle friend connections: the accounts you connect with through an invite link, the name you choose to show each friend (otherwise "Soul Circle friend"), and the fields you choose to share with each friend. Nothing is shared when you join; sharing is a separate per-friend choice that expires after 180 days unless renewed. Friends see only independently verified fields, and your account name is never shown.</li>
+<li>Journal entries and compatibility contacts you save</li>
+<li>Purchase, subscription and entitlement records received from approved payment or app-store providers. Soul Codex does not receive raw card numbers, security codes or card expiration dates.</li>
 </ul>
 
-<p><strong>Profile Information:</strong></p>
+<h3>1.2 Information collected automatically</h3>
 <ul>
-<li>Personal preferences and settings</li>
-<li>Optional biography or personal notes</li>
-<li>Relationship information (for compatibility readings)</li>
-<li>Journal entries and reflection notes</li>
+<li>Session identifiers needed for authenticated or server-backed experiences</li>
+<li>App or browser platform, operating system, screen size, request logs and error details needed to operate and secure the service</li>
+<li>If you turn on optional phone alerts, a push token that identifies your device to the push service, stored with your account until it is removed (see Section 7)</li>
 </ul>
+<p>Soul Codex does not enable Firebase Analytics.</p>
+</div>
 
-<p><strong>Communication Data:</strong></p>
+<div class="section">
+<h2>2. How We Use Information</h2>
 <ul>
-<li>Messages you write in the "Boundary Script" or "Before You Act" tools</li>
-<li>Tarot-style card draw interactions and reflections</li>
-</ul>
-
-<h3>1.2 Automatically Collected Information</h3>
-<p><strong>Device Information:</strong></p>
-<ul>
-<li>Device model, operating system, and version</li>
-<li>App version and crash logs</li>
-<li>Usage analytics (which features you access)</li>
-<li>General location (country/region, not GPS)</li>
-</ul>
-
-<p><strong>Technical Data:</strong></p>
-<ul>
-<li>IP address (for basic security)</li>
-<li>Session information</li>
-<li>Timestamps of app usage</li>
+<li>Generate and store the profile features you request</li>
+<li>Provide compatibility analysis and requested AI-assisted guidance</li>
+<li>Perform online place verification only when you opt in or invoke a server-backed feature that requires it</li>
+<li>Send notifications only when you opt in, including Soul Circle updates and phone alerts that tell you a friend joined or started sharing. Alert text is generic and never includes a name, sign or chart detail.</li>
+<li>Verify paid entitlements, and operate, secure, troubleshoot and improve the service</li>
 </ul>
 </div>
 
 <div class="section">
-<h2>2. How We Use Your Information</h2>
-<p>We use collected information for the following purposes:</p>
+<h2>3. Storage &amp; Security</h2>
+<p>Local-first profile creation and Connections contact records are stored on your device for offline access. Selecting contacts copies only the entries you choose. Requested server-backed features may store the information necessary to complete those requests in our production storage, and traffic to our servers is encrypted in transit.</p>
+<p>Payment information is entered through approved payment or app-store surfaces. We may retain minimal transaction, entitlement and redacted verification-audit records for paid-access verification, refunds, revocations, fraud prevention, disputes and legal obligations.</p>
+<p>No system is perfectly secure, and we cannot guarantee absolute security.</p>
+</div>
+
+<div class="section">
+<h2>4. Third-Party Services</h2>
 <ul>
-<li><strong>Providing Services:</strong> Calculate and display your astrological chart, numerology analysis, compatibility readings, and guidance features</li>
-<li><strong>Personalization:</strong> Tailor content and recommendations based on your birth data and preferences</li>
-<li><strong>App Improvement:</strong> Analyze usage patterns to improve features and user experience</li>
-<li><strong>Security:</strong> Detect and prevent fraud, abuse, and unauthorized access</li>
-<li><strong>Communication:</strong> Send app updates, service announcements, and support responses</li>
-<li><strong>Legal Compliance:</strong> Comply with applicable laws and regulations</li>
+<li><strong>OpenStreetMap / Nominatim:</strong> may receive place text when you explicitly request place resolution.</li>
+<li><strong>AI providers:</strong> may process profile context and the question needed to generate a response you request.</li>
+<li><strong>Stripe:</strong> may host secure web checkout when web purchasing is enabled.</li>
+<li><strong>Apple App Store and Google Play:</strong> process native subscription purchases when native purchasing is enabled.</li>
+<li><strong>Google Firebase Cloud Messaging:</strong> only if you turn on phone alerts, your device push token is sent to Firebase Cloud Messaging so alerts can reach your phone (on iPhone, through Apple's push service). The alert contains only generic text.</li>
+<li><strong>Infrastructure providers:</strong> host the app, database and encrypted network traffic required for server-backed features.</li>
 </ul>
 </div>
 
 <div class="section">
-<h2>3. Data Storage & Security</h2>
-
-<h3>3.1 Local Storage</h3>
-<p>By default, Soul Codex stores your birth information <strong>locally on your device</strong>. This data:</p>
-<ul>
-<li>Remains under your control</li>
-<li>Is not automatically synced to our servers</li>
-<li>Is encrypted on your device storage</li>
-<li>Is deleted when you uninstall the app (unless you export it)</li>
-</ul>
-
-<h3>3.2 Optional Cloud Storage</h3>
-<p>If you choose to enable cloud backup/sync features (if available):</p>
-<ul>
-<li>Your data is encrypted in transit (SSL/TLS)</li>
-<li>Data at rest is encrypted using industry-standard encryption</li>
-<li>You can disable sync or delete cloud data at any time</li>
-</ul>
-
-<h3>3.3 Security Measures</h3>
-<p>We implement reasonable security measures including:</p>
-<ul>
-<li>End-to-end encryption for sensitive data</li>
-<li>Secure authentication protocols</li>
-<li>Regular security audits</li>
-<li>Compliance with industry standards</li>
-</ul>
-<p><strong>However,</strong> no security system is impenetrable. While we strive to protect your information, we cannot guarantee absolute security.</p>
+<h2>5. Data Sharing</h2>
+<p>We do not sell or rent personal information for marketing. Data is shared with service providers only as needed to perform an action you request, operate or secure the service, or process a payment. We do not use your data to track you across other companies' apps or websites.</p>
+<p>Public Soul Codex cards are optional and user-controlled. Private profiles are not public by default. A public card contains only fields you deliberately selected and excludes private profile identifiers, exact birth details, assessment answers, raw verification evidence and raw Human Design data.</p>
+<p>Soul Circle sharing is optional and per friend. A friend sees only the fields you chose for that friend, calculated from your own verified profile when they look, and never your birth date, birth time, birthplace, coordinates or private reading. You can stop sharing, remove a friend, or block a friend at any time; blocking does not notify them. Comparison with a friend is calculated on your device.</p>
+<p>We may also disclose information where required by law.</p>
 </div>
 
-<div class="section">
-<h2>4. What We Do NOT Collect</h2>
-<p>Soul Codex <strong>intentionally does not collect or use:</strong></p>
-<ul>
-<li>Moon sign, Rising sign, or other planetary positions (if not independently verified)</li>
-<li>Human Design type, Enneagram type, or other personality systems</li>
-<li>Information from hidden accounts or background data</li>
-<li>Biometric data or health information</li>
-<li>Payment or financial information</li>
-<li>Precise GPS location</li>
-</ul>
-<p>These elements are intentionally withheld to maintain our evidence-first approach and to respect your privacy.</p>
-</div>
-
-<div class="section">
-<h2>5. Data Sharing & Disclosure</h2>
-
-<h3>5.1 We Do NOT Sell Your Data</h3>
-<p>We do not sell, rent, lease, or share your personal information with third parties for marketing purposes.</p>
-
-<h3>5.2 Service Providers</h3>
-<p>We may share limited information with trusted third-party service providers who assist us with:</p>
-<ul>
-<li>Cloud storage (if enabled)</li>
-<li>Analytics platforms</li>
-<li>Customer support</li>
-<li>App maintenance and hosting</li>
-</ul>
-<p>These providers are bound by confidentiality agreements and data processing agreements.</p>
-
-<h3>5.3 Legal Requirements</h3>
-<p>We may disclose your information if required by law, court order, or government request, or to protect our legal rights.</p>
-
-<h3>5.4 Business Transfers</h3>
-<p>If Soul Codex is acquired, merged, or undergoes bankruptcy, your information may be transferred as part of that transaction. We will notify you of any such change.</p>
-</div>
-
-<div class="section">
+<div class="section" id="retention">
 <h2>6. Data Retention</h2>
 <ul>
-<li><strong>Birth Data:</strong> Retained as long as your account is active. You can request deletion at any time.</li>
-<li><strong>Journal Entries:</strong> Retained until you delete them or close your account.</li>
-<li><strong>Usage Analytics:</strong> Retained for up to 12 months, then aggregated and anonymized.</li>
-<li><strong>Crash Logs:</strong> Retained for 30 days for debugging purposes.</li>
+<li><strong>On-device data:</strong> stays on your device until you clear it in the app or remove the app.</li>
+<li><strong>Server account, profiles, journal entries, shared links, compatibility contacts and notification subscriptions:</strong> kept until you delete your account (see Section 7).</li>
+<li><strong>Push tokens:</strong> removed when you turn off phone alerts, sign out, clear device data, or delete your account. If your device is offline at that moment, the token can remain until the push service reports it as no longer valid or you delete your account.</li>
+<li><strong>Billing records:</strong> minimal transaction, entitlement-verification, refund/revocation and related audit records may be retained where needed for financial integrity, fraud prevention, dispute handling or legal obligations.</li>
+<li><strong>Request logs:</strong> operational and security request logs may remain with our hosting provider for up to 7 days before automatic expiration. They are not used to restore a deleted account.</li>
+<li><strong>Backups:</strong> no scheduled production database backups are currently enabled, so deleted account and profile records are not intentionally retained in scheduled backups.</li>
+<li><strong>Legal holds:</strong> a record that must be kept to satisfy a legal obligation is kept only for the legally required period and is not used for ordinary product personalization.</li>
 </ul>
 </div>
 
-<div class="section">
-<h2>7. Your Privacy Rights</h2>
-
-<h3>7.1 Access & Portability</h3>
-<p>You have the right to:</p>
+<div class="section" id="deletion">
+<h2>7. Your Choices &amp; Deleting Your Data</h2>
 <ul>
-<li>Access your personal information</li>
-<li>Download your data in a portable format</li>
-<li>Request copies of your birth data and journal entries</li>
+<li>Create a local-only profile without online verification, and opt in to server-backed verification only when you want it.</li>
+<li>Inspect the profile information shown in the app.</li>
+<li>Clear local Soul Codex data from your current device.</li>
+<li>Create and revoke optional public-card links.</li>
+<li>Choose or change what each Soul Circle friend sees; stop sharing, remove or block a friend, and cancel unused invites.</li>
+<li>Turn off notifications in your browser or device settings. Phone alerts can also be turned off in Soul Circle.</li>
 </ul>
 
-<h3>7.2 Correction & Deletion</h3>
-<p>You have the right to:</p>
-<ul>
-<li>Correct inaccurate information</li>
-<li>Request deletion of your account and associated data</li>
-<li>Opt-out of analytics collection</li>
-</ul>
-
-<h3>7.3 How to Exercise Your Rights</h3>
-<p>Contact us at: <strong>privacy@soulcodex.app</strong></p>
-<p>We will respond to requests within 30 days.</p>
+<h3>7.1 Delete your account and data</h3>
+<p><strong>If you can access the app:</strong> use the permanent deletion control in the app's account/settings flow. It requires explicit confirmation before server deletion.</p>
+<p><strong>If you cannot access the app or account:</strong> email <a href="mailto:privacy@soulcodex.app">privacy@soulcodex.app</a> from the email address associated with the account and request deletion. We may ask you to verify account ownership. Do not send passwords or payment-card information.</p>
+<p>Deletion removes your account and saved profiles, journal entries and shared links, compatibility contacts and notification subscriptions, product-profile and personalization data associated with the account, and your Soul Circle connections, sharing choices and updates. See Section 6 for what may be retained.</p>
+<p>Deleting the app, clearing a browser, or signing out is not the same as deleting a server-backed account.</p>
 </div>
 
 <div class="section">
 <h2>8. Children's Privacy</h2>
-<p>Soul Codex is not intended for children under 13. We do not knowingly collect information from children under 13. If we become aware that a child under 13 has provided us with information, we will delete such information and terminate the child's account.</p>
-<p>For users between 13-18, parental consent may be required depending on your jurisdiction.</p>
+<p>Soul Codex is intended for people age 13 and older and is not directed at children under 13. If we learn that we collected personal information from a child under 13, we will delete it.</p>
 </div>
 
 <div class="section">
-<h2>9. California Privacy Rights (CCPA)</h2>
-<p>If you are a California resident, you have the following rights under the California Consumer Privacy Act:</p>
-<ul>
-<li><strong>Right to Know:</strong> What personal information is collected, used, and shared</li>
-<li><strong>Right to Delete:</strong> Request deletion of personal information (subject to exceptions)</li>
-<li><strong>Right to Opt-Out:</strong> Opt out of the sale or sharing of personal information</li>
-<li><strong>Right to Non-Discrimination:</strong> We will not discriminate against you for exercising your privacy rights</li>
-</ul>
-<p>To exercise these rights, contact: <strong>privacy@soulcodex.app</strong></p>
+<h2>9. Policy Changes</h2>
+<p>We may update this policy as the product changes. Significant changes will be presented through the app or another appropriate notice. The "Last Updated" date above shows the current version.</p>
+</div>
+
+<div class="section" id="contact">
+<h2>10. Contact Us</h2>
+<p>Privacy questions or data requests: <a href="mailto:privacy@soulcodex.app">privacy@soulcodex.app</a></p>
+<p>General support: <a href="mailto:support@soulcodex.app">support@soulcodex.app</a>. Please do not send passwords, birth details, private profile contents or payment-card details by email.</p>
 </div>
 
 <div class="section">
-<h2>10. European Privacy Rights (GDPR)</h2>
-<p>If you are located in the European Economic Area, you have the following rights:</p>
-<ul>
-<li><strong>Right of Access:</strong> Access to your personal data</li>
-<li><strong>Right to Rectification:</strong> Correct inaccurate data</li>
-<li><strong>Right to Erasure:</strong> Delete your data ("right to be forgotten")</li>
-<li><strong>Right to Restrict Processing:</strong> Limit how we use your data</li>
-<li><strong>Right to Data Portability:</strong> Export your data</li>
-<li><strong>Right to Object:</strong> Object to processing of your data</li>
-<li><strong>Right to Lodge a Complaint:</strong> File a complaint with your local data protection authority</li>
-</ul>
-</div>
-
-<div class="section">
-<h2>11. Contact Us</h2>
-<p>If you have questions, concerns, or requests regarding this Privacy Policy or our privacy practices:</p>
-<p><strong>Email:</strong> <a href="mailto:privacy@soulcodex.app">privacy@soulcodex.app</a></p>
-<p><strong>Response Time:</strong> We aim to respond to all privacy inquiries within 30 days.</p>
-</div>
-
-<div class="section">
-<h2>12. What Soul Codex IS</h2>
-<p>Soul Codex is a <strong>reflection and guidance tool</strong> that uses:</p>
-<ul>
-<li>Verified astrological calculations</li>
-<li>Deterministic numerology</li>
-<li>Evidence-based interpretation</li>
-<li>Symbolic frameworks for personal insight</li>
-</ul>
-</div>
-
-<div class="section">
-<h2>13. What Soul Codex IS NOT</h2>
-<p>Soul Codex is <strong>not</strong>:</p>
-<ul>
-<li>A medical or mental health tool</li>
-<li>A fortune-telling service</li>
-<li>A predictor of future events</li>
-<li>A substitute for professional advice (medical, legal, financial)</li>
-<li>A diagnostic tool</li>
-</ul>
+<h2>11. What Soul Codex Is Not</h2>
+<p>Soul Codex is a reflection and guidance tool. It is not a medical or mental health tool, a diagnostic tool, a predictor of future events, or a substitute for professional medical, legal or financial advice.</p>
 </div>
 
 <div class="section" style="border-top: 3px solid #7C3AED; padding-top: 20px;">
 <p style="text-align: center; color: #666; font-size: 0.9em;">
-  © 2026 Soul Codex. All rights reserved.<br>
-  Last updated: September 7, 2026
+  &copy; 2026 Soul Codex. No sale of personal data.<br>
+  Last updated: December 5, 2026
 </p>
 </div>
 
